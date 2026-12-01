@@ -12,21 +12,10 @@
 import Footer from "./components/Footer.vue";
 import NavBar from "./components/NavBar.vue";
 import Modal from "./components/Modal.vue";
-import NewDateNotice from "./components/modal_components/NewDateNotice.vue";
-import { useModal } from "./composables/useModal";
-const { openModal } = useModal();
 
 export default {
   name: "HackNJIT",
   components: { Footer, NavBar, Modal },
-  mounted() {
-    if (!localStorage.getItem("hideNewDateNotice") && Date.now() < new Date("Mar 9, 2026")) {
-      openModal({
-        title: "HackNJIT's New Date",
-        component: NewDateNotice,
-      });
-    }
-  }
 }
 </script>
 

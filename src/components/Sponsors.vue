@@ -1,5 +1,6 @@
 <template>
-  <div ref="sectionRef" class="Sponsors component-container section" id="Sponsors">
+  <!-- remove the if after so sponsors show-->
+  <div v-if="false" ref="sectionRef" class="Sponsors component-container section" id="Sponsors">
     <h2 class="section-title">Our Sponsors</h2>
     <div class="container">
       <div v-for="(sponsors, category, index1) in sponsors" :key="index1" class="category-container">

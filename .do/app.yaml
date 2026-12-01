@@ -4,7 +4,7 @@ alerts:
 ingress:
   rules:
   - component:
-      name: hacknjit-2025
+      name: hacknjit-2027
     match:
       path:
         prefix: /
@@ -16,7 +16,7 @@ static_sites:
   github:
     branch: main
     deploy_on_push: true
-    repo: njitacm/hacknjit-2025
+    repo: njitacm/hacknjit-2027
   index_document: index.html
-  name: hacknjit-2025
+  name: hacknjit-2027
   source_dir: /

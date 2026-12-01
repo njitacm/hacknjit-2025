@@ -8,22 +8,25 @@
     </div>
     <div class="content">
       <RouterLink to="/registration" class="router-link pill register-button">Register Now</RouterLink>
-      <TheCountdown />
+      <!--
+        <TheCountdown />
+      -->
     </div>
   </div>
 </template>
 
 <script>
-import TheCountdown from "./TheCountdown.vue";
+// import TheCountdown from "./TheCountdown.vue";
 import CurvedText from "./svg/CurvedText.vue";
 import { useIntersectionObserver } from '../composables/useIntersectionObserver';
 const { observe, unobserve } = useIntersectionObserver();
 
 export default {
-  components: { TheCountdown, CurvedText },
+  // components: { TheCountdown, CurvedText },
+  components: { CurvedText },
   mounted() {
     observe(this.$refs.sectionRef);
-    setInterval(this.interval, 5);
+    // setInterval(this.interval, 5);
   },
   beforeUnmount() {
     unobserve(this.$refs.sectionRef);

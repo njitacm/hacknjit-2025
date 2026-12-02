@@ -20,7 +20,7 @@
                 <img class="icon" src="../assets/icons/external_link.svg" />
               </a>
             </div>
-            <p class="key-info">November 21-22, 2026</p>
+            <p class="key-info">TBD, 2027</p>
           </div>
           <div class="key-info-sub-container">
             <div class="key-info-header">
